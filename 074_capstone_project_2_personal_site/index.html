@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iryna Levkivska | Personal Site</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="logo" href="#top">Iryna Levkivska</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div>
+        <p class="eyebrow">Student · Kyiv, Ukraine</p>
+        <h1>Hello, I am Iryna Levkivska</h1>
+        <p class="lead">
+          I study at Igor Sikorsky Kyiv Polytechnic Institute in group ZP-41.
+          I am learning to build simple, clear websites with HTML and CSS.
+        </p>
+        <p class="actions">
+          <a class="button" href="#resume">View resume</a>
+          <a class="button button-outline" href="#contact">Contact me</a>
+        </p>
+      </div>
+      <img src="images/avatar.jpg" alt="Illustrated portrait of Iryna Levkivska" width="280" height="280">
+    </section>
+
+    <section id="resume" class="band">
+      <div class="wrap">
+        <h2>Resume</h2>
+        <p class="section-text">
+          A short summary of my studies and skills.
+          The longer resume is
+          <a href="../031_capstone_project_1_online_resume/index.html">Capstone Project 1</a>.
+        </p>
+
+        <div class="card-row">
+          <article class="card">
+            <h3>Education</h3>
+            <h4>Igor Sikorsky Kyiv Polytechnic Institute</h4>
+            <p class="meta">Group ZP-41 · 2026</p>
+            <p>Web technologies course. I practice page structure, styling, and layouts that work on phones and computers.</p>
+          </article>
+
+          <article class="card">
+            <h3>Experience</h3>
+            <h4>Course projects</h4>
+            <p class="meta">2026</p>
+            <p>I build small pages for class: an online resume, a landing page, and this personal website.</p>
+          </article>
+
+          <article class="card">
+            <h3>Skills</h3>
+            <ul class="skills">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Flexbox</li>
+              <li>Responsive design</li>
+              <li>Semantic markup</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p class="section-text">Pages I have made while learning front-end development.</p>
+
+        <div class="card-row">
+          <article class="card">
+            <p class="tag">HTML</p>
+            <h3>Online resume</h3>
+            <p>A one-page resume with my education, experience, and skills.</p>
+            <a href="../031_capstone_project_1_online_resume/index.html">Open Capstone Project 1</a>
+          </article>
+
+          <article class="card">
+            <p class="tag">HTML + CSS</p>
+            <h3>TinDog</h3>
+            <p>A landing page for a playful dog app. It uses sections, buttons, and a colorful layout.</p>
+            <a href="../067/solution.html">Open TinDog</a>
+          </article>
+
+          <article class="card">
+            <p class="tag">HTML + CSS</p>
+            <h3>Personal site</h3>
+            <p>This website. One page with a hero, resume, projects, about, and contact section.</p>
+            <a href="#top">Back to top</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="band">
+      <div class="wrap about">
+        <div>
+          <h2>About me</h2>
+          <p>
+            I like pages that are easy to read. I am still at the beginning, so I keep the design simple:
+            clear headings, short text, and colors that do not fight with the words.
+          </p>
+          <p>
+            Outside of class I enjoy music, walks in Kyiv, and trying a new layout when a page feels crowded.
+          </p>
+        </div>
+        <aside class="card">
+          <h3>Interests</h3>
+          <ul>
+            <li>Web pages and clean layout</li>
+            <li>Learning by building small sites</li>
+            <li>Music</li>
+            <li>Walks in the city</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap contact">
+        <div>
+          <h2>Contact me</h2>
+          <p class="section-text">Send a message if you want to talk about a class project or a simple website.</p>
+          <address>
+            Iryna Levkivska<br>
+            Kyiv, Ukraine<br>
+            <a href="mailto:iryna.levkivska@kpi.ua">iryna.levkivska@kpi.ua</a>
+          </address>
+        </div>
+        <form class="card" action="mailto:iryna.levkivska@kpi.ua" method="post" enctype="text/plain">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Iryna Levkivska. Built with HTML and CSS.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
