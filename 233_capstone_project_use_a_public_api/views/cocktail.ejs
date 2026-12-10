@@ -1,0 +1,37 @@
+<%- include("partials/header") %>
+
+<article class="recipe">
+  <img src="<%= drink.strDrinkThumb %>" alt="<%= drink.strDrink %>">
+  <div>
+    <h1><%= drink.strDrink %></h1>
+    <p class="meta">
+      <%= drink.strCategory %>
+      <% if (drink.strAlcoholic) { %> · <%= drink.strAlcoholic %><% } %>
+      <% if (drink.strGlass) { %> · <%= drink.strGlass %><% } %>
+    </p>
+
+    <h2>Склад</h2>
+    <% if (ingredients.length === 0) { %>
+      <p>Склад для цього рецепта не вказаний.</p>
+    <% } else { %>
+      <ul class="ingredients">
+        <% ingredients.forEach(function(item) { %>
+          <li>
+            <% if (item.amount) { %><%= item.amount %> <% } %>
+            <%= item.name %>
+          </li>
+        <% }) %>
+      </ul>
+    <% } %>
+
+    <h2>Як приготувати</h2>
+    <p class="instructions"><%= drink.strInstructions %></p>
+
+    <div class="form-actions">
+      <a class="button" href="/random">Інший коктейль</a>
+      <a class="button button-quiet" href="/">Новий пошук</a>
+    </div>
+  </div>
+</article>
+
+<%- include("partials/footer") %>

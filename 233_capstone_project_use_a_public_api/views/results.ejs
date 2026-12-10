@@ -1,0 +1,27 @@
+<%- include("partials/header") %>
+
+<section class="intro">
+  <h1>Результати</h1>
+  <p class="lead">Запит: <%= name %></p>
+</section>
+
+<% if (drinks.length === 0) { %>
+  <p class="empty">Нічого не знайдено. Спробуйте іншу назву, наприклад margarita або mojito.</p>
+  <p><a href="/">Повернутися до пошуку</a></p>
+<% } else { %>
+  <ul class="cards">
+    <% drinks.forEach(function(drink) { %>
+      <li>
+        <a class="card" href="/cocktail/<%= drink.idDrink %>">
+          <img src="<%= drink.strDrinkThumb %>" alt="<%= drink.strDrink %>">
+          <div class="card-body">
+            <h2><%= drink.strDrink %></h2>
+            <p><%= drink.strCategory %></p>
+          </div>
+        </a>
+      </li>
+    <% }) %>
+  </ul>
+<% } %>
+
+<%- include("partials/footer") %>

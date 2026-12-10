@@ -1,0 +1,16 @@
+<%- include("partials/header") %>
+
+<article class="full-post">
+  <p class="post-date"><%= post.date %></p>
+  <h1><%= post.title %></h1>
+  <p class="post-body"><%= post.content %></p>
+  <div class="actions">
+    <a href="/edit/<%= post.id %>">Редагувати</a>
+    <form action="/delete/<%= post.id %>" method="POST">
+      <button type="submit" class="link-button">Видалити</button>
+    </form>
+    <a href="/">До всіх записів</a>
+  </div>
+</article>
+
+<%- include("partials/footer") %>

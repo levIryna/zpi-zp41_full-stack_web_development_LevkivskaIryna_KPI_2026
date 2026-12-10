@@ -1,0 +1,23 @@
+<%- include("partials/header") %>
+
+<section class="intro">
+  <h1>Знайдіть коктейль</h1>
+  <p class="lead">Введіть назву або відкрийте випадковий рецепт: фото, склад і як готувати.</p>
+</section>
+
+<% if (error) { %>
+  <p class="message"><%= error %></p>
+<% } %>
+
+<form class="search-form" action="/search" method="GET">
+  <label for="name">Назва</label>
+  <div class="search-row">
+    <input id="name" name="name" type="text" placeholder="Наприклад, mojito" value="<%= query %>">
+    <button type="submit">Шукати</button>
+  </div>
+</form>
+
+<p class="or">або</p>
+<p><a class="button" href="/random">Випадковий коктейль</a></p>
+
+<%- include("partials/footer") %>

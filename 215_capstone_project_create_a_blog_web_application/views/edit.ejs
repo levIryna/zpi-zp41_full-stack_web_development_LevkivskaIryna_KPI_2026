@@ -1,0 +1,23 @@
+<%- include("partials/header") %>
+
+<h1>Редагувати запис</h1>
+<p class="lead">Змініть заголовок або текст і збережіть.</p>
+
+<% if (error) { %>
+  <p class="message"><%= error %></p>
+<% } %>
+
+<form class="post-form" action="/edit/<%= post.id %>" method="POST">
+  <label for="title">Заголовок</label>
+  <input type="text" id="title" name="title" value="<%= post.title %>" required>
+
+  <label for="content">Текст</label>
+  <textarea id="content" name="content" rows="12" required><%= post.content %></textarea>
+
+  <div class="form-actions">
+    <button type="submit">Зберегти</button>
+    <a class="button button-quiet" href="/posts/<%= post.id %>">Скасувати</a>
+  </div>
+</form>
+
+<%- include("partials/footer") %>

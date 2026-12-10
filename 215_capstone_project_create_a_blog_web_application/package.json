@@ -1,0 +1,13 @@
+{
+  "name": "blog-web-application",
+  "version": "1.0.0",
+  "description": "A simple blog built with Node.js, Express, and EJS. Posts are stored in memory.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2"
+  }
+}

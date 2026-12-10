@@ -1,0 +1,29 @@
+<%- include("partials/header") %>
+
+<section class="intro">
+  <h1>Записи</h1>
+  <p class="lead">Читайте свої записи або напишіть новий.</p>
+</section>
+
+<% if (posts.length === 0) { %>
+  <p class="empty">Записів ще немає. <a href="/compose">Напишіть перший</a>.</p>
+<% } else { %>
+  <ul class="post-list">
+    <% posts.forEach(function(post) { %>
+      <li class="post-card">
+        <p class="post-date"><%= post.date %></p>
+        <h2><a href="/posts/<%= post.id %>"><%= post.title %></a></h2>
+        <p class="excerpt"><%= post.content.length > 160 ? post.content.slice(0, 160) + "…" : post.content %></p>
+        <div class="actions">
+          <a href="/posts/<%= post.id %>">Читати</a>
+          <a href="/edit/<%= post.id %>">Редагувати</a>
+          <form action="/delete/<%= post.id %>" method="POST">
+            <button type="submit" class="link-button">Видалити</button>
+          </form>
+        </div>
+      </li>
+    <% }) %>
+  </ul>
+<% } %>
+
+<%- include("partials/footer") %>

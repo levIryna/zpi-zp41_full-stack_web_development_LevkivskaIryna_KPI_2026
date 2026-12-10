@@ -1,0 +1,14 @@
+{
+  "name": "cocktail-finder",
+  "version": "1.0.0",
+  "description": "A small site that shows cocktail recipes from TheCocktailDB.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,20 @@
+<%- include("partials/header") %>
+
+<h1>Новий запис</h1>
+<p class="lead">Напишіть заголовок і текст запису.</p>
+
+<% if (error) { %>
+  <p class="message"><%= error %></p>
+<% } %>
+
+<form class="post-form" action="/compose" method="POST">
+  <label for="title">Заголовок</label>
+  <input type="text" id="title" name="title" required>
+
+  <label for="content">Текст</label>
+  <textarea id="content" name="content" rows="12" required></textarea>
+
+  <button type="submit">Опублікувати</button>
+</form>
+
+<%- include("partials/footer") %>
